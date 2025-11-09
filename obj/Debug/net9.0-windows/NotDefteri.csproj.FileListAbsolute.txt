@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\notDefteri\bin\Debug\net9.0-windows\NotDefteri.exe
+C:\Users\ASUS\Desktop\notDefteri\bin\Debug\net9.0-windows\NotDefteri.deps.json
+C:\Users\ASUS\Desktop\notDefteri\bin\Debug\net9.0-windows\NotDefteri.runtimeconfig.json
+C:\Users\ASUS\Desktop\notDefteri\bin\Debug\net9.0-windows\NotDefteri.dll
+C:\Users\ASUS\Desktop\notDefteri\bin\Debug\net9.0-windows\NotDefteri.pdb
+C:\Users\ASUS\Desktop\notDefteri\obj\Debug\net9.0-windows\NotDefteri.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\notDefteri\obj\Debug\net9.0-windows\NotDefteri.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\notDefteri\obj\Debug\net9.0-windows\NotDefteri.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\notDefteri\obj\Debug\net9.0-windows\NotDefteri.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\notDefteri\obj\Debug\net9.0-windows\NotDefteri.dll
+C:\Users\ASUS\Desktop\notDefteri\obj\Debug\net9.0-windows\refint\NotDefteri.dll
+C:\Users\ASUS\Desktop\notDefteri\obj\Debug\net9.0-windows\NotDefteri.pdb
+C:\Users\ASUS\Desktop\notDefteri\obj\Debug\net9.0-windows\NotDefteri.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\notDefteri\obj\Debug\net9.0-windows\ref\NotDefteri.dll
